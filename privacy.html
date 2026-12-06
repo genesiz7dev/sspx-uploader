@@ -10,7 +10,7 @@
 <main>
 <p><a href="index.html">← SSPX Uploader</a></p>
 <h1>Privacy Policy</h1>
-<p class="by">Effective 2026-12-06</p>
+<p class="by">Effective 2026-12-06 · updated 2026-12-06 (editing of the app's own uploads)</p>
 
 <section lang="en">
 <p>SSPX Uploader ("the app") is a personal desktop tool run by HK Labs on its own computer.
@@ -20,7 +20,8 @@
 <h2>Information the app accesses</h2>
 <ul>
 <li>With the <code>youtube.upload</code> permission: it uploads a video file chosen by the channel owner, together with the title, description, tags, privacy setting and thumbnail the owner wrote.</li>
-<li>With the <code>youtube.readonly</code> permission: it reads the signed-in channel's ID and name, and the processing and privacy status of videos the app uploaded.</li>
+<li>With the <code>youtube.readonly</code> permission: it reads the signed-in channel's ID and name, and the title, processing status, privacy status and content labels of videos the app uploaded.</li>
+<li>With the <code>youtube.force-ssl</code> permission: it changes only the title, description, tags, privacy setting and content labels (altered/synthetic content, paid promotion) of videos the app itself uploaded, when the channel owner asks for it. It never deletes videos and never reads or changes comments, captions or ratings.</li>
 </ul>
 <p>The app does not access email addresses, contacts, other videos, comments, playlists, analytics or any other Google user data.</p>
 
@@ -48,7 +49,7 @@ Locally stored tokens and logs are deleted by removing the app's local files; st
 <h2>개인정보처리방침 (한국어 요약)</h2>
 <ul>
 <li>이 앱은 <strong>YouTube API 서비스를 사용</strong>하며, 사용 시 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>도 함께 적용됩니다.</li>
-<li>쓰는 정보: 채널 주인이 고른 영상과 제목·설명·태그·공개 범위·썸네일을 올리고(<code>youtube.upload</code>), 채널 ID·이름과 이 앱이 올린 영상의 처리·공개 상태를 읽습니다(<code>youtube.readonly</code>). 그 밖의 구글 사용자 정보는 읽지 않습니다.</li>
+<li>쓰는 정보: 채널 주인이 고른 영상과 제목·설명·태그·공개 범위·썸네일을 올리고(<code>youtube.upload</code>), 채널 ID·이름과 이 앱이 올린 영상의 제목·처리·공개 상태·표시를 읽으며(<code>youtube.readonly</code>), 채널 주인이 원할 때 이 앱이 올린 영상의 제목·설명·태그·공개 범위·콘텐츠 표시만 고칩니다(<code>youtube.force-ssl</code>). 영상을 지우지 않고 댓글·자막·평가는 읽거나 바꾸지 않습니다. 그 밖의 구글 사용자 정보는 읽지 않습니다.</li>
 <li>보관: 로그인 토큰·채널 이름·올린 기록은 HK Labs 의 컴퓨터 안 파일에만 둡니다. 구글 밖 어떤 서버로도 보내지 않고, 제3자에게 팔거나 넘기지 않으며, 광고나 AI 학습에 쓰지 않습니다. 쿠키·분석 도구가 없습니다.</li>
 <li>Google API 에서 받은 정보는 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</li>
 <li>권한 취소: <a href="https://security.google.com/settings/security/permissions">구글 보안 설정 페이지</a>에서 언제든지 취소할 수 있습니다. 컴퓨터에 남은 토큰·기록은 앱 파일을 지우면 사라지며, 요청 시 30일 안에 지웁니다.</li>
